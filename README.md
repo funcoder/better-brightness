@@ -26,3 +26,7 @@ Open the app, tap **Allow changing brightness**, then turn it on.
 ## Status
 
 Early version, built for a Pixel 9 Pro XL. No internet permission and no data collection.
+
+## Licence
+
+[MIT](LICENSE)
